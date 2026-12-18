@@ -76,8 +76,11 @@
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
-<p>You can install the development version of RedKinNet from GitHub with:</p>
+<p>You can install the released version of RedKinNet from CRAN with:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"RedKinNet"</span><span class="op">)</span></span></code></pre></div>
+<p>or the development version from GitHub with:</p>
+<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># install.packages("remotes")</span></span>
 <span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"PaoloDalena/RedKinNet"</span><span class="op">)</span></span></code></pre></div>
 </div>
@@ -85,7 +88,7 @@
 <h2 id="example">Example<a class="anchor" aria-label="anchor" href="#example"></a>
 </h2>
 <p>The package includes <code>rkn_example</code>, a synthetic cohort with a kinship table and covariates.</p>
-<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/PaoloDalena/RedKinNet" class="external-link">RedKinNet</a></span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># Check the samples: duplicates and possible contamination</span></span>
@@ -192,6 +195,7 @@
 <div class="dev-status">
 <h2 data-toc-skip>Dev status</h2>
 <ul class="list-unstyled">
+<li><a href="https://CRAN.R-project.org/package=RedKinNet" class="external-link"><img src="https://www.r-pkg.org/badges/version/RedKinNet" alt="CRAN status"></a></li>
 <li><a href="https://github.com/PaoloDalena/RedKinNet/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/PaoloDalena/RedKinNet/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
 <li><a href="https://www.gnu.org/licenses/gpl-3.0" class="external-link"><img src="https://img.shields.io/badge/license-GPL%20%28%3E%3D%203%29-blue.svg" alt="License: GPL (&gt;= 3)"></a></li>
 <li><a href="https://doi.org/10.5281/zenodo.24499855" class="external-link"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24499855-blue.svg" alt="DOI"></a></li>

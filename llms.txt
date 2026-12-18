@@ -25,7 +25,14 @@ Among the many largest selections, RedKinNet can:
 
 ## Installation
 
-You can install the development version of RedKinNet from GitHub with:
+You can install the released version of RedKinNet from CRAN with:
+
+``` r
+
+install.packages("RedKinNet")
+```
+
+or the development version from GitHub with:
 
 ``` r
 

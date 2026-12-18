@@ -16,6 +16,7 @@ knitr::opts_chunk$set(
 # RedKinNet <img src="man/figures/logo.png" align="right" height="138" alt="" />
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/RedKinNet)](https://CRAN.R-project.org/package=RedKinNet)
 [![R-CMD-check](https://github.com/PaoloDalena/RedKinNet/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/PaoloDalena/RedKinNet/actions/workflows/R-CMD-check.yaml)
 [![License: GPL (>= 3)](https://img.shields.io/badge/license-GPL%20%28%3E%3D%203%29-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24499855-blue.svg)](https://doi.org/10.5281/zenodo.24499855)
@@ -41,7 +42,13 @@ largest selections, RedKinNet can:
 
 ## Installation
 
-You can install the development version of RedKinNet from GitHub with:
+You can install the released version of RedKinNet from CRAN with:
+
+```r
+install.packages("RedKinNet")
+```
+
+or the development version from GitHub with:
 
 ```r
 # install.packages("remotes")

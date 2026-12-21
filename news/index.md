@@ -2,6 +2,8 @@
 
 ## RedKinNet 0.1.0
 
+CRAN release: 2026-12-18
+
 First release.
 
 - [`rkn_graph_from_kinship()`](https://paolodalena.github.io/RedKinNet/reference/rkn_graph_from_kinship.md)

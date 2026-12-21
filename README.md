@@ -115,4 +115,11 @@ at <https://paolodalena.github.io/RedKinNet/>.
 
 ## Citation
 
-Run `citation("RedKinNet")` for the reference to cite.
+If you use RedKinNet, please cite the article that describes the method:
+
+> Dalena P, Geremia S, Caimo A, Barbati G, d'Adamo AP (2026). RedKinNet: exact selection of
+> unrelated individuals from kinship networks, with selection uncertainty and composition targets.
+> bioRxiv preprint. <https://doi.org/10.64898/2026.12.18.775252>
+
+Run `citation("RedKinNet")` for this reference and for that of the package, in text and BibTeX
+formats.

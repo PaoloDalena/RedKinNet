@@ -1,4 +1,19 @@
 bibentry(
+  bibtype = "Misc",
+  title = "{RedKinNet}: exact selection of unrelated individuals from kinship networks, with selection uncertainty and composition targets",
+  author = c(
+    person("Paolo", "Dalena"),
+    person("Sara", "Geremia"),
+    person("Alberto", "Caimo"),
+    person("Giulia", "Barbati"),
+    person(c("Adamo", "Pio"), "d'Adamo")
+  ),
+  year = "2026",
+  howpublished = "bioRxiv preprint",
+  doi = "10.64898/2026.12.18.775252"
+)
+
+bibentry(
   bibtype = "Manual",
   title = "{RedKinNet}: Selection of Unrelated Individuals from Kinship Networks",
   author = person("Paolo", "Dalena"),
